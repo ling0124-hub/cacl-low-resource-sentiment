@@ -10,7 +10,7 @@ Only the train/validation/test assignment is released.
 
 | Language | Source | Train | Val | Test | Total |
 |---|---|---|---|---|---|
-| Sinhala | three-class version of the Sinhala news-comment corpus (19,875 samples) | 12,918 | 2,982 | 3,975 | 19,875 |
+| Sinhala | three-class version of the Sinhala news-comment corpus | 12,918 | 2,982 | 3,975 | 19,875 |
 | Tamil   | code-mixed Tamil–English corpus, five labels mapped to three | 13,339 | 2,355 | 1,743 | 17,437 |
 | Bengali | three-class Bengali sentiment corpus | 12,624 | 2,228 | 3,000 | 17,852 |
 
@@ -31,14 +31,6 @@ drawn from the training portion because the baseline study provides no validatio
 
 Splits are produced with `torch.utils.data.random_split` using a fixed seed and are
 therefore fully reproducible from the released corpora.
-
-## Training
-
-```bash
-python -m src.main --tau 0.1 --eps 0.5 --seed 72 --output_dir outputs/run
-```
-
-`--tau` sets the contrastive temperature, `--eps` the FGM perturbation radius.
 
 ## Main results (Macro-F1)
 
