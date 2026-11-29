@@ -40,7 +40,6 @@ def sinhala(out):
         "SINHALA_CSV",
         "data/adjusted_data_19875.csv",
     )
-    seed = 72
     test_ratio = 0.8      # TRAIN_TEST_SPLIT
     val_split = 0.8125    # TRAIN_VAL_SPLIT
 
