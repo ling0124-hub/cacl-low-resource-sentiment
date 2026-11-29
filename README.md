@@ -32,13 +32,6 @@ drawn from the training portion because the baseline study provides no validatio
 Splits are produced with `torch.utils.data.random_split` using a fixed seed and are
 therefore fully reproducible from the released corpora.
 
-## Training
-
-```bash
-python -m src.main --tau 0.1 --eps 0.5 --seed 72 --output_dir outputs/run
-```
-
-`--tau` sets the contrastive temperature, `--eps` the FGM perturbation radius.
 
 ## Main results (Macro-F1)
 
